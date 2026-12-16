@@ -4,8 +4,4 @@ Tutti i diritti riservati.
 Il Babbo Bastardo (pagina, testi, frasi, disegni, animazioni e codice in index.html) è opera di Sasa_ilDoc.
 È vietato copiare, modificare, ripubblicare o vendere, anche in parte, senza autorizzazione scritta dell'autore.
 
-Eccezione: i file nella cartella voce/ (meSpeak, basato su speak.js ed eSpeak) restano sotto la loro licenza
-originale GNU GPL v3 (c) Norbert Landsteiner e autori di eSpeak: https://www.npmjs.com/package/mespeak
-
-Voce del Babbo: modello Piper "it_IT-riccardo-x_low" (rhasspy/piper-voices), motore Piper (MIT),
-onnxruntime-web (MIT), piper-phonemize/eSpeak NG (GPL v3) nella cartella voce/.
+La voce del Babbo (file nella cartella voce/) è la voce di Sasa_ilDoc: stessi diritti riservati.
